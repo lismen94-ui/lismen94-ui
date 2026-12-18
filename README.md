@@ -18,4 +18,4 @@ Parto da un bisogno vero, scrivo le decisioni in un piano e uso l'AI per ragiona
 
 ## Contatti
 
-LinkedIn: *in arrivo*
+[LinkedIn](https://www.linkedin.com/in/lisa-mennillo-webdev)
